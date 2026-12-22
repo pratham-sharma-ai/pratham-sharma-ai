@@ -1,63 +1,30 @@
-# 👋 Hi there, I'm **Pratham Sharma**
+# Pratham Sharma
 
-🚀 **AI Consultant** | **Data Scientist** | **Digital Transformation Specialist**  
-🎓 SPJIMR Mumbai | IIT Madras | INSEAD, Paris  
-💼 Ex-Samsung Research  
+**Product & Strategy Lead, Enterprise AI** · Bengaluru  
+Agentic AI · LLMs · Multi-agent systems · 0→1 builder
 
----
+I build and sell enterprise AI. Across 7+ years in product, consulting and engineering (SOAIS, Accenture Strategy, CAST, Exxat, Samsung R&D), I have taken an agentic AI platform from 0 to 1, run discovery and pilots with enterprise buyers, and deployed the product with customers myself.
 
-## 🚀 About Me  
-I’m an **AI enthusiast turned consultant**, passionate about applying **AI, Data Science, and Generative AI** to solve **real-world business problems**.  
-With degrees from **SPJIMR**, **IIT Madras**, and **INSEAD**, I bring a unique blend of **technical expertise** and **business strategy** to every engagement.  
+SPJIMR (MBA) · IIT Madras · INSEAD
 
-With 5+ years of **global experience** (South Korea 🇰🇷, Europe 🇪🇺, and the U.S. 🇺🇸), I specialize in helping organizations **unlock value from AI** and drive **digital transformation** initiatives.
+## What I'm building
 
----
+**[TurboCore AI](https://turbocoreai.com)**: agentic change-assurance platform across SAP, Oracle, Workday and Jira that shows ERP teams what a change will impact before it ships. Multi-agent orchestration, MCP, GraphRAG context graphs and evaluation pipelines. *(Proprietary)*
 
-## 💡 What Drives Me  
-- 🔹 Enabling **Data-Driven Decision-Making**  
-- 🔹 Designing **AI-Powered Business Solutions**  
-- 🔹 Bridging the gap between **AI Technology & Business Strategy**  
-- 🔹 Driving **Digital Transformation at Scale**
+**[ClaimFlow AI](https://github.com/pratham-sharma-ai/claimflow-ai)**: open-source agentic system for denied health-insurance claims, built on Gemini (extraction → classification → contradiction mapping → case synthesis). On my own disputed claim it analysed 50+ emails, found 99% of the insurer's replies were the same template, and surfaced contradictions that supported filings with IRDAI, the Insurance Ombudsman and the Consumer Forum. The insurer has since refunded the year's premium.
 
----
+## Writing
 
-## 🛠️ Core Competencies  
-- **AI Strategy** | **Machine Learning** | **Generative AI (GenAI)**  
-- **Natural Language Processing (NLP)** | **Retrieval-Augmented Generation (RAG)**  
-- **Data Engineering** | **End-to-End ML Pipelines**  
-- **Specialisation**: High-Tech | Social Impact  
+- *Shree Sati Import Export: Leveraging GenAI for Inventory Optimization*, SAGE teaching case (2025)
+- *Troika of Digital, Physical and Electric Infrastructure and India's E-commerce Growth*, Forbes India (2024)
+- *Smart Sentimental Agent Analysis through Live Streaming Data*, IEEE (2018)
 
-### ⚙️ Tech Stack  
-`Python` | `TensorFlow` | `PyTorch` | `Azure` | `GCP` | `Power BI` | `Docker` | `SQL`
+## Toolbox
 
----
+Python · SQL · GCP (Professional Cloud Architect) · Azure · Gemini · Claude · OpenAI · MCP · RAG · ChromaDB · Streamlit · Power BI · Tableau
 
-## 📈 Featured Projects & Case Studies
+## Now
 
-| 🚀 **Project** | 📝 **Description** | 🌐 **Potential Business Value** |
-|----------------|-------------------|----------------------------|
-| **Customer Churn Prediction** | Developed a machine learning model designed to identify high-risk customers for a telecom provider. The project focused on predictive analytics to support customer retention strategies. | Enables **proactive retention campaigns** and supports **reducing customer churn**, contributing to **improved customer lifetime value**. |
+Chapter Lead, AI Tinkerers Bengaluru. Open to senior product, forward-deployed, AI strategy and founder's office roles in enterprise AI.
 
----
-
-## 🤖 Try My AI Chatbot
-
-Chat with my AI career coach. Click the button below to launch it in a new tab:
-
-[![Launch Chatbot](https://img.shields.io/badge/🚀%20Launch%20Chatbot-blueviolet?style=for-the-badge)](https://huggingface.co/spaces/prathamZoro/Career_Conversation)
-
----
-
-## 🎯 Currently Focused On  
-- 🚀 Preparing to **join a global AI consulting role**  
-- 🧠 Exploring **GenAI solutions** for varied clients  
-- ⚖️ Diving into **AI Governance & Responsible AI**  
-- 📚 Building a **case study-driven AI portfolio**  
-- 💡 Mastering **Prompt Engineering, Agentic AI & RAG architectures**
-
----
-
-## 🤝 Let's Connect!  
-📬 **Email**: [pgpm2024.pratham@spjimr.org](mailto:pgpm2024.pratham@spjimr.org)  
-🔗 **LinkedIn**: https://www.linkedin.com/in/pratham-sharma-spjimr/
+**[LinkedIn](https://www.linkedin.com/in/pratham-sharma1)** · theprathamsharma1@gmail.com
