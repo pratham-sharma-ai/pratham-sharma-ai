@@ -13,6 +13,8 @@ SPJIMR (MBA) · IIT Madras · INSEAD
 
 **[ClaimFlow AI](https://github.com/pratham-sharma-ai/claimflow-ai)**: open-source agentic system for denied health-insurance claims, built on Gemini (extraction → classification → contradiction mapping → case synthesis). On my own disputed claim it analysed 50+ emails, found 99% of the insurer's replies were the same template, and surfaced contradictions that supported filings with IRDAI, the Insurance Ombudsman and the Consumer Forum. The insurer has since refunded the year's premium.
 
+**[Quote Engine](https://github.com/pratham-sharma-ai/quote-engine)**: reads vendor quotes in any format, checks each price, and finds the best award within the buyer's rules. AI reads, code decides.
+
 ## Writing
 
 - *Shree Sati Import Export: Leveraging GenAI for Inventory Optimization*, SAGE teaching case (2025)
